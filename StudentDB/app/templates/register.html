@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/register.css' %}">  
+</head>
+<body>
+    <!-- From Uiverse.io by SelfMadeSystem --> 
+<div class="nav">
+  <div class="container">
+    <a class="btn" href="{% url 'home' %}">Home</a>
+    <a class="btn" href="{% url 'register' %}">Register</a>
+    <a class="btn" href="{% url 'studentRecord' %}">studentRecord</a>
+    <a class="btn" href="{% url 'recycle' %}">Recycle</a>
+    <svg
+      class="outline"
+      overflow="visible"
+      width="100%"
+      height="60"
+      viewBox="0 0 400 60"
+      preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect
+        class="rect"
+        pathLength="100"
+        x="0"
+        y="0"
+        width="400"
+        height="60"
+        fill="transparent"
+        stroke-width="5"
+      ></rect>
+    </svg>
+  </div>
+</div>
+
+
+<!-- From Uiverse.io by Yaya12085 --> 
+<form class="form" method="post" action="{% url 'register' %}">
+    {% csrf_token %}
+    <p class="title">Register </p>
+    <p class="message">Signup now and get full access to our app. </p>
+        <div class="flex">
+        <label>
+            <input required="" placeholder="" type="text" class="input" name="name">
+            <span>Name</span>
+        </label>
+    </div>  
+    
+    <label>
+        <input required="" placeholder="" type="number" class="input" name="age">
+        <span>Age</span>
+    </label>
+    <label>
+        <input required="" placeholder="" type="email" class="input" name="email">
+        <span>Email</span>
+    </label> 
+        
+    
+    <button class="submit">Submit</button>
+    <p class="signin">Already have an acount ? <a href="#">Signin</a> </p>
+</form>
+

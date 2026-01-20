@@ -1,0 +1,103 @@
+h1{
+    color: #2c3e50;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+p{
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    color: #6b9fb3;
+    text-align: center;
+}
+
+
+.row.g-3{
+    margin-top: 1rem;
+    margin-left: 32rem;
+    margin-bottom: 1rem;
+    width: 30%;
+    border: 2px solid #86a8cb;
+    background: linear-gradient(135deg, #669de3 0%, #c8d1d5 100%);
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(87, 118, 168, 0.2);
+    padding: 1rem;
+}
+
+body {
+    background: linear-gradient(135deg, #faf9f5 0%, #c3cfe2 100%);
+}
+
+h1 {
+    color: #0b1003;
+}
+
+p {
+    color: #4a5568;
+}
+
+a {
+    color: #dee2c1;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #d7d5a3;
+}
+
+button {
+    margin-left: 5rem;
+    width: 15rem;
+    background: linear-gradient(315deg, #5972bd 0%, #718cd0 75%);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(102, 126, 234, 0.4);
+    opacity: 0.9;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+input, textarea, select {
+    border: 2px solid #bfd39d;
+    border-radius: 6px;
+    padding: 0.5rem;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #f5f7fa;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #d4d3b6;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.2);
+}  
+
+label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: block;
+    color: #2c3e50;
+}
+
+h2 {
+    color: #4a5568;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}

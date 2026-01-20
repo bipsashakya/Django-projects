@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/recycle.css' %}">
+</head>
+<body>
+    <!-- From Uiverse.io by SelfMadeSystem --> 
+<div class="nav">
+  <div class="container">
+    <a class="btn" href="{% url 'home' %}">Home</a>
+    <a class="btn" href="{% url 'register' %}">Register</a>
+    <a class="btn" href="{% url 'studentRecord' %}">studentRecord</a>
+    <a class="btn" href="{% url 'recycle' %}">Recycle</a>
+    <svg
+      class="outline"
+      overflow="visible"
+      width="100%"
+      height="60"
+      viewBox="0 0 400 60"
+      preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect
+        class="rect"
+        pathLength="100"
+        x="0"
+        y="0"
+        width="400"
+        height="60"
+        fill="transparent"
+        stroke-width="5"
+      ></rect>
+    </svg>
+  </div>
+</div>
+
+<div class="content">
+    <h1>Recycle Bin</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for student in deleted_students %}
+            <tr>
+                <td>{{ student.name }}</td>
+                <td>{{ student.age }}</td>
+                <td>{{ student.email }}</td>
+                <td>
+                    <a href="{% url 'restore_student' student.id %}">Restore</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
